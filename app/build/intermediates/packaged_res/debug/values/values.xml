@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LoveSketch</string>
+    <string name="firebase_database_url" translatable="false">https://lovesketch-f6c82-default-rtdb.europe-west1.firebasedatabase.app</string>
+    <string name="gcm_defaultSenderId" translatable="false">862095902300</string>
+    <string name="google_api_key" translatable="false">AIzaSyBZCI2j3QyRTLcZtL92QM6-T_qY-DIwq7M</string>
+    <string name="google_app_id" translatable="false">1:862095902300:android:7c93747838df0341b08899</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBZCI2j3QyRTLcZtL92QM6-T_qY-DIwq7M</string>
+    <string name="google_storage_bucket" translatable="false">lovesketch-f6c82.firebasestorage.app</string>
+    <string name="project_id" translatable="false">lovesketch-f6c82</string>
+    <string name="wallpaper_description">Рисунки от любимого человека на обоях</string>
+    <style name="Theme.LoveSketch" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorBackground">#FF181B22</item>
+        <item name="android:statusBarColor">#FF181B22</item>
+        <item name="android:navigationBarColor">#FF181B22</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.LoveSketch.Transparent" parent="Theme.LoveSketch">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

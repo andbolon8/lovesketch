@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.lovesketch">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+
+    <uses-feature
+        android:name="android.software.live_wallpaper"
+        android:required="true" />
+
+    <application
+        android:name=".LoveSketchApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="LoveSketch"
+        android:theme="@style/Theme.LoveSketch"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="false">
+
+        <!-- ══════════════════════════════════════════
+             АКТИВИТИ
+             ══════════════════════════════════════════ -->
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.LoveSketch">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".drawing.DrawingActivity" />
+        <activity android:name=".ui.PairActivity" />
+        <activity android:name=".ui.PaywallActivity" />
+
+        <activity
+            android:name=".receiver.WakeScreenActivity"
+            android:exported="false"
+            android:showOnLockScreen="true"
+            android:turnScreenOn="true"
+            android:showWhenLocked="true"
+            android:theme="@style/Theme.LoveSketch.Transparent" />
+
+        <!-- ══════════════════════════════════════════
+             LIVE WALLPAPER
+             ══════════════════════════════════════════ -->
+        <service
+            android:name=".wallpaper.LoveSketchWallpaperService"
+            android:exported="true"
+            android:label="LoveSketch"
+            android:permission="android.permission.BIND_WALLPAPER">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.wallpaper"
+                android:resource="@xml/wallpaper_config" />
+        </service>
+
+    </application>
+</manifest>

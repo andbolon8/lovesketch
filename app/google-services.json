@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "862095902300",
+    "project_id": "lovesketch-f6c82",
+    "storage_bucket": "lovesketch-f6c82.firebasestorage.app",
+    "firebase_url": "https://lovesketch-f6c82-default-rtdb.europe-west1.firebasedatabase.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:862095902300:android:7c93747838df0341b08899",
+        "android_client_info": {
+          "package_name": "com.lovesketch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZCI2j3QyRTLcZtL92QM6-T_qY-DIwq7M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

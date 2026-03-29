@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LoveSketch" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorBackground">#FF181B22</item>
+        <item name="android:statusBarColor">#FF181B22</item>
+        <item name="android:navigationBarColor">#FF181B22</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.LoveSketch.Transparent" parent="Theme.LoveSketch">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
